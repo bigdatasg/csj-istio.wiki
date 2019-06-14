@@ -16,10 +16,19 @@
 
 #### Helpful sys admin commands for this Lab:
 
-1. Print the value of an Environment variable echo $<name_of_environment_variable>
-(Note: The environment variable must already exist or have been set else will return nothing.)
+1. Print the value of an Environment variable
+Note: The environment variable must already exist or have been set else will return nothing.
+```
+echo $<name_of_environment_variable>
+```
 
 2. Prepend a filepath to the PATH environment variable:
+```
 export PATH=<file_path>:$PATH
+```
 
-3. $PWD - prints the current working directory. Use it to refer to a file_path that you want to point to from the directory you are currently in.
+3. Print the current working directory.
+Tip: Use it to refer to a desired file path relative to the directory you are currently in.
+```
+$PWD
+```
